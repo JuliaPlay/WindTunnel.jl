@@ -9,6 +9,7 @@ const PLAY = (
     green = "#60ad51",
     purple = "#aa79c1",
     red = "#d5635c",
+    amber = "#e5a24a",
 )
 
 """

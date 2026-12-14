@@ -44,3 +44,9 @@ explore(backend = MetalBackend())
 - Add a temperature field and let warm air rise in plumes.
 
 Find a small change to try among the [good first issues](https://github.com/JuliaPlay/WindTunnel.jl/labels/good%20first%20issue).
+
+## Where to go next
+
+- [WaterLily.jl](https://github.com/WaterLily-jl/WaterLily.jl) is a fast, serious incompressible flow solver with moving bodies.
+- [Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) simulates fluids from lab tanks to the ocean, on CPUs and GPUs.
+- [Trixi.jl](https://github.com/trixi-framework/Trixi.jl) solves compressible flow and other hyperbolic equations with high-order methods.

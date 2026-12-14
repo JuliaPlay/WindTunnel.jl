@@ -1,0 +1,25 @@
+name = "WindTunnel"
+uuid = "ba849037-a421-44d6-aaef-feb9dff32ccb"
+version = "0.1.0"
+
+[deps]
+FFMPEG_jll = "b22a6f82-2f65-5046-a5b2-351ab43fb4e5"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+
+[compat]
+CairoMakie = "0.15"
+FFMPEG_jll = "9"
+KernelAbstractions = "0.9, 0.10"
+Makie = "0.24"
+Random = "1.10"
+Test = "1.10"
+julia = "1.10"
+
+[extras]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test", "CairoMakie"]
